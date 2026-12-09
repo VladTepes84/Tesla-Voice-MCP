@@ -1,5 +1,12 @@
 # Tesla Voice MCP
 
+![License: MIT](https://img.shields.io/badge/License-MIT-1473B9?style=for-the-badge)
+![MCP: Server](https://img.shields.io/badge/MCP-Server-7157D9?style=for-the-badge)
+![Tesla: Fleet API](https://img.shields.io/badge/Tesla-Fleet%20API-C9353F?style=for-the-badge)
+![Deployment: Self hosted](https://img.shields.io/badge/Deployment-Self%20hosted-2D9B57?style=for-the-badge)
+![Status: Experimental](https://img.shields.io/badge/Status-Experimental-D89513?style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/VladTepes84/Tesla-Voice-MCP?style=for-the-badge)
+
 **Beyond the Tesla API: one assistant-ready layer for vehicle data, deliberate commands, trip intelligence and charging decisions.**
 
 Tesla Voice MCP is an experimental, open-source, **self-hosted Model Context Protocol (MCP) server** that connects compatible AI clients to selected Tesla Fleet API capabilities—and combines them with road routing, energy estimates, charging-source discovery, private preferences and explicit command safeguards.
